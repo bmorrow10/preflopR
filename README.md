@@ -8,7 +8,7 @@ Each chart is a 13×13 hand matrix showing every possible starting hand combinat
 
 > 6-Handed, Button (BTN) — one of the widest ranges
 
-![Example chart](examples/preflopR_6p_BTN.png)
+![Example chart](examples/preflopR6pBTN.png)
 
 ## Requirements
 
