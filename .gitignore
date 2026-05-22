@@ -1,0 +1,17 @@
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Generated chart output folders
+charts/
+charts_*/
+
+# Loose PNG outputs (keep only examples/)
+*.png
+!examples/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
